@@ -1,0 +1,133 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 02:09:28,721 [    INFO] Validating 101 files
+2026-12-13 02:09:44,521 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:44,552 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:44,635 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:44,865 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:44,893 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:44,928 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:45,050 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:45,451 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 02:09:54,277 [    INFO] [1/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161016_behavior+ecephys.nwb: OK
+2026-12-13 02:09:57,399 [    INFO] [2/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161004_behavior+ecephys.nwb: OK
+2026-12-13 02:10:04,244 [    INFO] [3/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161014_behavior+ecephys.nwb: OK
+2026-12-13 02:10:05,778 [    INFO] [4/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161006_behavior+ecephys.nwb: OK
+2026-12-13 02:10:14,210 [    INFO] [5/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161013_behavior+ecephys.nwb: OK
+2026-12-13 02:10:15,399 [    INFO] [6/101] sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150730_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:10:16,355 [    INFO] [7/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161007_behavior+ecephys.nwb: OK
+2026-12-13 02:10:16,727 [    INFO] [8/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161010_behavior+ecephys.nwb: 2 issues
+2026-12-13 02:10:19,550 [    INFO] [9/101] sub-YutaMouse57/sub-YutaMouse57_ses-YutaMouse57-161011_behavior+ecephys.nwb: OK
+2026-12-13 02:10:24,063 [    INFO] [10/101] sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150728_behavior+ecephys.nwb: OK
+2026-12-13 02:10:24,572 [    INFO] [11/101] sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150804_behavior+ecephys.nwb: OK
+2026-12-13 02:10:29,199 [    INFO] [12/101] sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150727_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:10:31,899 [    INFO] [13/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160916_behavior+ecephys.nwb: OK
+2026-12-13 02:10:34,240 [    INFO] [14/101] sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150729_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:10:34,559 [    INFO] [15/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160914_behavior+ecephys.nwb: OK
+2026-12-13 02:10:35,569 [    INFO] [16/101] sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150803_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:10:36,513 [    INFO] [17/101] sub-YutaMouse39/sub-YutaMouse39_ses-YutaMouse39-150731_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:10:47,579 [    INFO] [18/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160908_behavior+ecephys.nwb: OK
+2026-12-13 02:10:50,270 [    INFO] [19/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56b160915_behavior+ecephys.nwb: OK
+2026-12-13 02:10:50,499 [    INFO] [20/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56b160913_behavior+ecephys.nwb: OK
+2026-12-13 02:10:52,909 [    INFO] [21/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160915_behavior+ecephys.nwb: OK
+2026-12-13 02:10:55,449 [    INFO] [22/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160912_behavior+ecephys.nwb: OK
+2026-12-13 02:10:56,950 [    INFO] [23/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160913_behavior+ecephys.nwb: OK
+2026-12-13 02:10:57,616 [    INFO] [24/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56b160914_behavior+ecephys.nwb: OK
+2026-12-13 02:11:03,657 [    INFO] [25/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160906_ecephys.nwb: OK
+2026-12-13 02:11:05,367 [    INFO] [26/101] sub-YutaMouse56/sub-YutaMouse56_ses-YutaMouse56-160911_behavior+ecephys.nwb: OK
+2026-12-13 02:11:06,132 [    INFO] [27/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55b160907_behavior+ecephys.nwb: OK
+2026-12-13 02:11:09,935 [    INFO] [28/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160910_behavior+ecephys.nwb: OK
+2026-12-13 02:11:14,813 [    INFO] [29/101] sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150609_behavior+ecephys.nwb: OK
+2026-12-13 02:11:16,955 [    INFO] [30/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160911_behavior+ecephys.nwb: OK
+2026-12-13 02:11:16,994 [    INFO] [31/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160909_behavior+ecephys.nwb: OK
+2026-12-13 02:11:17,647 [    INFO] [32/101] sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150610_behavior+ecephys.nwb: OK
+2026-12-13 02:11:18,470 [    INFO] [33/101] sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150617_behavior+ecephys.nwb: OK
+2026-12-13 02:11:18,885 [    INFO] [34/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160907_behavior+ecephys.nwb: OK
+2026-12-13 02:11:24,818 [    INFO] [35/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160902_behavior+ecephys.nwb: OK
+2026-12-13 02:11:26,774 [    INFO] [36/101] sub-YutaMouse55/sub-YutaMouse55_ses-YutaMouse55-160901_behavior+ecephys.nwb: OK
+2026-12-13 02:11:27,101 [    INFO] [37/101] sub-YutaMouse44/sub-YutaMouse44_ses-YutaMouse44-151128_behavior+ecephys.nwb: OK
+2026-12-13 02:11:28,452 [    INFO] [38/101] sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150612_behavior+ecephys.nwb: OK
+2026-12-13 02:11:30,208 [    INFO] [39/101] sub-YutaMouse44/sub-YutaMouse44_ses-YutaMouse44-151130_behavior+ecephys.nwb: OK
+2026-12-13 02:11:34,305 [    INFO] [40/101] sub-YutaMouse44/sub-YutaMouse44_ses-YutaMouse44-151129_behavior+ecephys.nwb: OK
+2026-12-13 02:11:34,597 [    INFO] [41/101] sub-YutaMouse37/sub-YutaMouse37_ses-YutaMouse37-150611_behavior+ecephys.nwb: OK
+2026-12-13 02:11:37,430 [    INFO] [42/101] sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54-160630_behavior+ecephys.nwb: OK
+2026-12-13 02:11:48,572 [    INFO] [43/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151114_behavior+ecephys.nwb: OK
+2026-12-13 02:11:57,127 [    INFO] [44/101] sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54-160701_behavior+ecephys.nwb: OK
+2026-12-13 02:11:57,571 [    INFO] [45/101] sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54b160701_behavior+ecephys.nwb: OK
+2026-12-13 02:12:01,521 [    INFO] [46/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151105_behavior+ecephys.nwb: OK
+2026-12-13 02:12:07,264 [    INFO] [47/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151104_behavior+ecephys.nwb: OK
+2026-12-13 02:12:08,932 [    INFO] [48/101] sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54-160702_behavior+ecephys.nwb: OK
+2026-12-13 02:12:11,498 [    INFO] [49/101] sub-YutaMouse54/sub-YutaMouse54_ses-YutaMouse54b160702_behavior+ecephys.nwb: OK
+2026-12-13 02:12:14,671 [    INFO] [50/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151118_behavior+ecephys.nwb: OK
+2026-12-13 02:12:15,524 [    INFO] [51/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151111_ecephys.nwb: OK
+2026-12-13 02:12:16,397 [    INFO] [52/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151112_behavior+ecephys.nwb: OK
+2026-12-13 02:12:20,597 [    INFO] [53/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151102_behavior+ecephys.nwb: 2 issues
+2026-12-13 02:12:20,829 [    INFO] [54/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151117_behavior+ecephys.nwb: OK
+2026-12-13 02:12:24,426 [    INFO] [55/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151110_ecephys.nwb: OK
+2026-12-13 02:12:27,283 [    INFO] [56/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151103_behavior+ecephys.nwb: OK
+2026-12-13 02:12:28,337 [    INFO] [57/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151116_behavior+ecephys.nwb: OK
+2026-12-13 02:12:38,038 [    INFO] [58/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151108_behavior+ecephys.nwb: OK
+2026-12-13 02:12:45,571 [    INFO] [59/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151106_behavior+ecephys.nwb: OK
+2026-12-13 02:12:49,289 [    INFO] [60/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150219_behavior+ecephys.nwb: OK
+2026-12-13 02:12:49,787 [    INFO] [61/101] sub-YutaMouse38/sub-YutaMouse38_ses-YutaMouse38-150709_behavior+ecephys.nwb: OK
+2026-12-13 02:12:50,478 [    INFO] [62/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151109_ecephys.nwb: OK
+2026-12-13 02:12:51,018 [    INFO] [63/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150220_behavior+ecephys.nwb: OK
+2026-12-13 02:12:51,320 [    INFO] [64/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150221_behavior+ecephys.nwb: OK
+2026-12-13 02:12:56,111 [    INFO] [65/101] sub-YutaMouse42/sub-YutaMouse42_ses-YutaMouse42-151113_behavior+ecephys.nwb: OK
+2026-12-13 02:13:05,789 [    INFO] [66/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150218_behavior+ecephys.nwb: OK
+2026-12-13 02:13:06,438 [    INFO] [67/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150226_behavior+ecephys.nwb: OK
+2026-12-13 02:13:09,288 [    INFO] [68/101] sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140328_behavior+ecephys.nwb: OK
+2026-12-13 02:13:10,780 [    INFO] [69/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150224_behavior+ecephys.nwb: OK
+2026-12-13 02:13:11,522 [    INFO] [70/101] sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140325_behavior+ecephys.nwb: OK
+2026-12-13 02:13:15,132 [    INFO] [71/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150222_behavior+ecephys.nwb: OK
+2026-12-13 02:13:17,835 [    INFO] [72/101] sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140327_behavior+ecephys.nwb: OK
+2026-12-13 02:13:19,788 [    INFO] [73/101] sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140324_behavior+ecephys.nwb: OK
+2026-12-13 02:13:21,843 [    INFO] [74/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150223_behavior+ecephys.nwb: OK
+2026-12-13 02:13:24,049 [    INFO] [75/101] sub-YutaMouse40/sub-YutaMouse40_ses-YutaMouse40-150814_behavior+ecephys.nwb: OK
+2026-12-13 02:13:24,729 [    INFO] [76/101] sub-YutaMouse40/sub-YutaMouse40_ses-YutaMouse40-150812_behavior+ecephys.nwb: OK
+2026-12-13 02:13:25,446 [    INFO] [77/101] sub-YutaMouse33/sub-YutaMouse33_ses-YutaMouse33-150225_behavior+ecephys.nwb: OK
+2026-12-13 02:13:26,071 [    INFO] [78/101] sub-YutaMouse20/sub-YutaMouse20_ses-YutaMouse20-140321_behavior+ecephys.nwb: OK
+2026-12-13 02:13:29,833 [    INFO] [79/101] sub-YutaMouse40/sub-YutaMouse40_ses-YutaMouse40-150816_behavior+ecephys.nwb: OK
+2026-12-13 02:13:33,153 [    INFO] [80/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150829_behavior+ecephys.nwb: OK
+2026-12-13 02:13:35,490 [    INFO] [81/101] sub-YutaMouse23/sub-YutaMouse23_ses-YutaMouse23-140805_behavior+ecephys.nwb: OK
+2026-12-13 02:13:36,175 [    INFO] [82/101] sub-YutaMouse23/sub-YutaMouse23_ses-YutaMouse23-140806_behavior+ecephys.nwb: OK
+2026-12-13 02:13:37,433 [    INFO] [83/101] sub-YutaMouse23/sub-YutaMouse23_ses-YutaMouse23-140804_behavior+ecephys.nwb: OK
+2026-12-13 02:13:45,957 [    INFO] [84/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150901_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:13:51,678 [    INFO] [85/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150903_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:13:57,534 [    INFO] [86/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150831_behavior+ecephys.nwb: OK
+2026-12-13 02:13:57,689 [    INFO] [87/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150830_behavior+ecephys.nwb: OK
+2026-12-13 02:14:00,398 [    INFO] [88/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150909_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:14:02,599 [    INFO] [89/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150902_behavior+ecephys.nwb: OK
+2026-12-13 02:14:06,591 [    INFO] [90/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150908_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:14:10,712 [    INFO] [91/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150910_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:14:14,179 [    INFO] [92/101] sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51b160516_behavior+ecephys.nwb: OK
+2026-12-13 02:14:16,167 [    INFO] [93/101] sub-YutaMouse41/sub-YutaMouse41_ses-YutaMouse41-150911_behavior+ecephys.nwb: 1 issue
+2026-12-13 02:14:17,892 [    INFO] [94/101] sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51b160514_behavior+ecephys.nwb: OK
+2026-12-13 02:14:23,767 [    INFO] [95/101] sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51-160516_behavior+ecephys.nwb: OK
+2026-12-13 02:14:25,970 [    INFO] [96/101] sub-YutaMouse51/sub-YutaMouse51_ses-YutaMouse51-160515_behavior+ecephys.nwb: OK
+2026-12-13 02:14:27,896 [    INFO] [97/101] sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160302_behavior+ecephys.nwb: OK
+2026-12-13 02:14:29,001 [    INFO] [98/101] sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160301_behavior+ecephys.nwb: OK
+2026-12-13 02:14:29,931 [    INFO] [99/101] sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160304_behavior+ecephys.nwb: OK
+2026-12-13 02:14:31,542 [    INFO] [100/101] sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160303_behavior+ecephys.nwb: OK
+2026-12-13 02:14:35,351 [    INFO] [101/101] sub-YutaMouse45/sub-YutaMouse45_ses-YutaMouse45-160305_behavior+ecephys.nwb: OK
+2026-12-13 02:14:36,803 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 116
+By severity:
+  WARNING: 15
+  INFO: 101
+By validator:
+  dandi: 101
+  nwbinspector: 15
+By standard:
+  DANDI-LAYOUT: 101
+  N/A: 15
+2026-12-13 02:14:36,804 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.09.26Z-4235.log
+2026-12-13 02:14:37,570 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-02.14.37Z-27828.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
